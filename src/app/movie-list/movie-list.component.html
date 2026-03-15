@@ -1,0 +1,42 @@
+<div class="movie-list-page">
+  <div class="header">
+    <h1>Movie Results</h1>
+    <p *ngIf="movies.length">Found {{ movies.length }} movies</p>
+  </div>
+
+  <!-- Loading removed - instant movies -->
+
+  <div *ngIf="error" class="error">
+    <p>{{ error }}</p>
+    <a routerLink="/search">Try again</a>
+  </div>
+
+  <div *ngIf="!loading && !error && movies.length === 0" class="no-results">
+    <p>No movies found. Try different search.</p>
+    <a routerLink="/search">New Search</a>
+  </div>
+
+  <div class="movies-grid" *ngIf="!loading && movies.length">
+    @for (movie of movies; track movie.id) {
+      <div class="movie-card">
+        <div class="movie-poster">
+          <img [src]="'https://image.tmdb.org/t/p/w500' + movie.poster_path" 
+               [alt]="movie.title"
+               loading="lazy">
+        <div class="movie-overlay">
+          <button routerLink="/movie/{{ movie.id }}" class="view-details-btn">View Details</button>
+        </div>
+        </div>
+        <div class="movie-info">
+          <h3 class="movie-title">{{ movie.title }}</h3>
+          <div class="movie-meta">
+            <span class="year">{{ movie.release_date | year }}</span>
+            <span class="rating">{{ movie.vote_average | rating }}/10</span>
+          </div>
+          <p class="movie-overview">{{ movie.overview | slice:0:150 }}...</p>
+        </div>
+      </div>
+    }
+  </div>
+</div>
+

@@ -1,0 +1,62 @@
+[
+  {
+    "id": 111119,
+    "title": "Pushpa 2: The Rule",
+    "original_title": "పుష్ప 2: ది రూల్",
+    "release_date": "2024-12-06",
+    "poster_path": "/9k9iTFC3B8BzzmiUZuA5M5zaWsK.jpg",
+    "overview": "Pushpa Raj continues his saga. High quality Google-optimized images.",
+    "vote_average": 8.5,
+    "vote_count": 1500,
+    "genre_ids": [28,18,80],
+    "backdrop_path": "/pushpa2-backdrop.jpg"
+  },
+  {
+    "id": 111120,
+    "title": "RRR",
+    "original_title": "రౌరవేళు",
+    "release_date": "2022-03-25",
+    "poster_path": "/lm3YKO1w1BexRNe1v3m6FSQr4sq.jpg",
+    "overview": "Indian warriors fight British rule - epic action.",
+    "vote_average": 7.9,
+    "vote_count": 1200,
+    "genre_ids": [28,18,36],
+    "backdrop_path": "/rrr-backdrop.jpg"
+  },
+  {
+    "id": 111121,
+    "title": "KGF Chapter 2",
+    "original_title": "K.G.F: Chapter 2",
+    "release_date": "2022-04-14",
+    "poster_path": "/v5ku9IXDPkyoNNrddG4wkYN37.jpg",
+    "overview": "Rocky vs Adheera - gold mafia empire.",
+    "vote_average": 8.1,
+    "vote_count": 1800,
+    "genre_ids": [28,18,80],
+    "backdrop_path": "/kgf2-backdrop.jpg"
+  },
+  {
+    "id": 111122,
+    "title": "Animal",
+    "original_title": "Animal",
+    "release_date": "2023-12-01",
+    "poster_path": "/xtTdtA14kIPxK1m1ClgHsIfA0W4.jpg",
+    "overview": "Father-son revenge saga - intense drama.",
+    "vote_average": 6.6,
+    "vote_count": 900,
+    "genre_ids": [28,18,80],
+    "backdrop_path": "/animal-backdrop.jpg"
+  },
+  {
+    "id": 111123,
+    "title": "Jawan",
+    "original_title": "Jawan",
+    "release_date": "2023-09-07",
+    "poster_path": "/jFt1wAxVSc6v3xK8EylOurZovwS.jpg",
+    "overview": "Vikram Rathore fights corruption.",
+    "vote_average": 7.1,
+    "vote_count": 1100,
+    "genre_ids": [28,18,53],
+    "backdrop_path": "/jawan-backdrop.jpg"
+  }
+]

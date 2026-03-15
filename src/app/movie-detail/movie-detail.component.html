@@ -1,0 +1,54 @@
+<div class="detail-page">
+  <div *ngIf="loading" class="loading">Loading movie details...</div>
+  
+  <div *ngIf="error" class="error">
+    <p>{{ error }}</p>
+    <a routerLink="/search">Back to Search</a>
+  </div>
+
+  <div *ngIf="movie" class="movie-detail">
+    <div class="backdrop" [style.background-image]="'url(https://image.tmdb.org/t/p/original' + movie.backdrop_path + ')'">
+      <div class="overlay"></div>
+    </div>
+    
+    <div class="content">
+      <div class="poster-section">
+        <img [src]="'https://image.tmdb.org/t/p/w400' + movie.poster_path" 
+             [alt]="movie.title"
+             class="poster">
+      </div>
+      
+      <div class="info-section">
+        <h1 class="title">{{ movie.title }}</h1>
+        <div class="meta">
+          <span class="release">{{ movie.release_date | year }}</span>
+          <span class="rating">{{ movie.vote_average | rating }}/10 
+            <span class="vote-count">({{ movie.vote_count }} votes)</span>
+          </span>
+        </div>
+        
+        <div class="actions">
+          <button class="btn-primary">Add to Watchlist ⭐</button>
+          <a routerLink="/search" class="btn-secondary">New Search</a>
+        </div>
+        
+        <div *ngIf="movieInfo" class="detailed-info">
+          <div class="row">
+            <div><strong>Runtime:</strong> {{ movieInfo.runtime }}</div>
+            <div><strong>Director:</strong> {{ movieInfo.director }}</div>
+          </div>
+          <div class="row">
+            <div><strong>Genres:</strong> {{ movieInfo.genres.join(', ') }}</div>
+            <div><strong>Cast:</strong> {{ movieInfo.cast }}</div>
+          </div>
+        </div>
+        
+        <div class="overview">
+          <h2>Synopsis</h2>
+          <p>{{ movie.overview }}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+

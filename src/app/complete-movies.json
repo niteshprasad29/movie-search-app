@@ -1,0 +1,72 @@
+[
+  {
+    "id": 111118,
+    "title": "Pushpa: The Rise - Part 1",
+    "image_path": "https://image.tmdb.org/t/p/w500/4eZE50wcSdo0LiTjo6rNInTIiru.jpg",
+    "release_date": "2021-12-17",
+    "vote_average": 7.7
+  },
+  {
+    "id": 111119,
+    "title": "Pushpa 2: The Rule",
+    "image_path": "https://image.tmdb.org/t/p/w500/9k9iTFC3B8BzzmiUZuA5M5zaWsK.jpg",
+    "release_date": "2024-12-06",
+    "vote_average": 8.5
+  },
+  {
+    "id": 111111,
+    "title": "Dangal",
+    "image_path": "https://image.tmdb.org/t/p/w500/kBjmBnITtAzwnrIIMrV81pkrtee.jpg",
+    "release_date": "2016-12-23",
+    "vote_average": 8.3
+  },
+  {
+    "id": 111112,
+    "title": "3 Idiots",
+    "image_path": "https://image.tmdb.org/t/p/w500/rCzpDGLbOoPwLjy3O41dXa1c2V8.jpg",
+    "release_date": "2009-12-25",
+    "vote_average": 8.0
+  },
+  {
+    "id": 27205,
+    "title": "Inception",
+    "image_path": "https://image.tmdb.org/t/p/w500/9gk7adHYeDvHkCSEqAvQNLV5Uge.jpg",
+    "release_date": "2010-07-15",
+    "vote_average": 8.4
+  },
+  {
+    "id": 111120,
+    "title": "RRR",
+    "image_path": "https://image.tmdb.org/t/p/w500/lm3YKO1w1BexRNe1v3m6FSQr4sq.jpg",
+    "release_date": "2022-03-25",
+    "vote_average": 7.9
+  },
+  {
+    "id": 111121,
+    "title": "KGF Chapter 2",
+    "image_path": "https://image.tmdb.org/t/p/w500/v5ku9IXDPkyoNNrddG4wkYN37.jpg",
+    "release_date": "2022-04-14",
+    "vote_average": 8.1
+  },
+  {
+    "id": 111122,
+    "title": "Animal",
+    "image_path": "https://image.tmdb.org/t/p/w500/xtTdtA14kIPxK1m1ClgHsIfA0W4.jpg",
+    "release_date": "2023-12-01",
+    "vote_average": 6.6
+  },
+  {
+    "id": 111123,
+    "title": "Jawan",
+    "image_path": "https://image.tmdb.org/t/p/w500/jFt1wAxVSc6v3xK8EylOurZovwS.jpg",
+    "release_date": "2023-09-07",
+    "vote_average": 7.1
+  },
+  {
+    "id": 111113,
+    "title": "Gully Boy",
+    "image_path": "https://image.tmdb.org/t/p/w500/aAnOrJkletTn6BeW9N5idRDwtFv.jpg",
+    "release_date": "2019-02-14",
+    "vote_average": 7.5
+  }
+]

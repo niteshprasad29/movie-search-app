@@ -1,0 +1,67 @@
+{
+  "111118": {
+    "id": 111118,
+    "title": "Pushpa: The Rise - Part 1",
+    "overview": "Pushpa Raj, a coolie in Seshachalam hills, rises in smuggling. All info + images provided.",
+    "release_date": "2021-12-17",
+    "poster_path": "/4eZE50wcSdo0LiTjo6rNInTIiru.jpg",
+    "backdrop_path": "/w8YFrO2Dwqi6OTYJdNTkByDLr1M.jpg",
+    "vote_average": 7.7,
+    "genres": ["Action", "Drama", "Crime"],
+    "runtime": "175 min",
+    "director": "Sukumar",
+    "cast": "Allu Arjun, Rashmika Mandanna"
+  },
+  "111111": {
+    "id": 111111,
+    "title": "Dangal",
+    "overview": "Mahavir Singh Phogat teaches daughters wrestling against all odds.",
+    "release_date": "2016-12-23",
+    "poster_path": "/kBjmBnITtAzwnrIIMrV81pkrtee.jpg",
+    "backdrop_path": "/hxDzdWXSCT5lKU0vPS3v4HdztCF.jpg",
+    "vote_average": 8.3,
+    "genres": ["Drama", "Biography"],
+    "runtime": "161 min",
+    "director": "Nitesh Tiwari",
+    "cast": "Aamir Khan, Fatima Sana Shaikh"
+  },
+  "111112": {
+    "id": 111112,
+    "title": "3 Idiots",
+    "overview": "Three friends navigate engineering college and life lessons.",
+    "release_date": "2009-12-25",
+    "poster_path": "/rCzpDGLbOoPwLjy3O41dXa1c2V8.jpg",
+    "backdrop_path": "/cqQmuGqTPhyUkKRcivkUrlR3FKw.jpg",
+    "vote_average": 8.0,
+    "genres": ["Comedy", "Drama"],
+    "runtime": "170 min",
+    "director": "Rajkumar Hirani",
+    "cast": "Aamir Khan, R. Madhavan, Sharman Joshi"
+  },
+  "27205": {
+    "id": 27205,
+    "title": "Inception",
+    "overview": "Dom Cobb enters dreams to plant ideas.",
+    "release_date": "2010-07-15",
+    "poster_path": "/9gk7adHYeDvHkCSEqAvQNLV5Uge.jpg",
+    "backdrop_path": "/oiuqMgCprfWmWPBuMeYON4qT45I.jpg",
+    "vote_average": 8.4,
+    "genres": ["Action", "Adventure", "Sci-Fi"],
+    "runtime": "148 min",
+    "director": "Christopher Nolan",
+    "cast": "Leonardo DiCaprio, Joseph Gordon-Levitt"
+  },
+  "111113": {
+    "id": 111113,
+    "title": "Gully Boy",
+    "overview": "Street rapper Murad dreams of rap stardom.",
+    "release_date": "2019-02-14",
+    "poster_path": "/aAnOrJkletTn6BeW9N5idRDwtFv.jpg",
+    "backdrop_path": "/oPB5Z4SEUsgPY5FWLb1iAd1VeaS.jpg",
+    "vote_average": 7.5,
+    "genres": ["Drama", "Music"],
+    "runtime": "158 min",
+    "director": "Zoya Akhtar",
+    "cast": "Ranveer Singh, Alia Bhatt"
+  }
+}

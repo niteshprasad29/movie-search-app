@@ -1,0 +1,36 @@
+<div class="search-page">
+  <div class="hero">
+    <h1>Find Your Next Favorite Movie</h1>
+    <p>Search millions of movies from our database</p>
+  </div>
+  
+  <form (ngSubmit)="onSearch()" class="hero-search">
+    <input 
+      type="text" 
+      [(ngModel)]="searchQuery"
+      name="query"
+      placeholder="Enter movie name (e.g., Inception)"
+      class="hero-input"
+    >
+    <button type="submit" class="hero-btn">Search Movies</button>
+  </form>
+  
+  <div class="features">
+    <div class="feature">
+      <div class="feature-icon">🎥</div>
+      <h3>Rich Details</h3>
+      <p>Get ratings, release dates, and full synopses</p>
+    </div>
+    <div class="feature">
+      <div class="feature-icon">⭐</div>
+      <h3>Trusted Ratings</h3>
+      <p>Average user ratings from thousands of votes</p>
+    </div>
+    <div class="feature">
+      <div class="feature-icon">⚡</div>
+      <h3>Fast Search</h3>
+      <p>Instant results powered by TMDB API</p>
+    </div>
+  </div>
+</div>
+
